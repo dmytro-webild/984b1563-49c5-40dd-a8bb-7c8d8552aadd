@@ -58,7 +58,7 @@ export default function LandingPage() {
           background={{ variant: "plain" }}
           mediaItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-modern-ai-powered-dashboard-interface--1773800801552-e9d421de.png",              imageAlt: "A modern AI-powered dashboard interface for roofing lead management"
+              imageSrc: "http://img.b2bpic.net/free-photo/financial-growth-investment-success_84443-74077.jpg?id=426493701",              imageAlt: "A modern AI-powered dashboard interface for roofing lead management"
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-office-or-meeting-room-sh-1773800800546-6528bc5c.png",              imageAlt: "Professional office meeting room"
