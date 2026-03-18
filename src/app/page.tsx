@@ -156,7 +156,7 @@ export default function LandingPage() {
             },
             {
               id: "4",              name: "David Kumar",              role: "Operations Manager",              company: "Bay Area HVAC Plus",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/professional-headshot-of-a-younger-male--1773800800337-261689c5.png",              imageAlt: "David Kumar headshot"
+              imageSrc: "http://img.b2bpic.net/free-vector/blue-circle-with-white-user_78370-4707.jpg?id=145857007",              imageAlt: "David Kumar headshot"
             },
             {
               id: "5",              name: "Jennifer Davis",              role: "Dispatcher",              company: "Coastal Plumbing Experts",              rating: 5,
