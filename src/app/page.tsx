@@ -143,7 +143,7 @@ export default function LandingPage() {
           useInvertedBackground={false}
           testimonials={[
             {
-              id: "1",              name: "Mike Chen",              role: "Owner",              company: "Bay Area Roofing Solutions",              rating: 5,
+              id: "1",              name: "Diego Cortesi",              role: "Owner",              company: "Bay Area Roofing Solutions",              rating: 5,
               imageSrc: "http://img.b2bpic.net/free-vector/blue-circle-with-white-user_78370-4707.jpg?id=145857007",              imageAlt: "Mike Chen headshot"
             },
             {
