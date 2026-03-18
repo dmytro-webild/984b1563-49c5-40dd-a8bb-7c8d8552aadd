@@ -21,7 +21,7 @@ export default function LandingPage() {
       borderRadius="soft"
       contentWidth="mediumLarge"
       sizing="mediumSizeLargeTitles"
-      background="noiseDiagonalGradient"
+      background="circleGradient"
       cardStyle="inset"
       primaryButtonStyle="radial-glow"
       secondaryButtonStyle="solid"
@@ -55,7 +55,7 @@ export default function LandingPage() {
             }
           ]}
           buttonAnimation="slide-up"
-          background={{ variant: "noiseDiagonalGradient" }}
+          background={{ variant: "plain" }}
           mediaItems={[
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-modern-ai-powered-dashboard-interface--1773800801552-e9d421de.png",              imageAlt: "A modern AI-powered dashboard interface for roofing lead management"
@@ -64,13 +64,13 @@ export default function LandingPage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-office-or-meeting-room-sh-1773800800546-6528bc5c.png",              imageAlt: "Professional office meeting room"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-clean-modern-illustration-showing-an-a-1773800802173-4a616633.png?_wi=1",              imageAlt: "AI automation icon"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-clean-modern-illustration-showing-an-a-1773800802173-4a616633.png",              imageAlt: "AI automation icon"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-illustration-showing-a-24-1773800799769-04771ddb.png?_wi=1",              imageAlt: "24/7 service support"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-illustration-showing-a-24-1773800799769-04771ddb.png",              imageAlt: "24/7 service support"
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/an-upward-trending-chart-or-growth-arrow-1773800800390-61244f86.png?_wi=1",              imageAlt: "Revenue growth chart"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/an-upward-trending-chart-or-growth-arrow-1773800800390-61244f86.png",              imageAlt: "Revenue growth chart"
             },
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-roofing-or-service-techni-1773800800979-b0eaabeb.png",              imageAlt: "Professional roofing technician"
@@ -90,13 +90,13 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           features={[
             {
-              id: "capture",              title: "Instant Lead Capture",              description: "AI responds to missed calls and incoming leads with instant SMS. Customers confirm appointments via text without waiting for your team. No lead falls through the cracks.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-clean-modern-illustration-showing-an-a-1773800802173-4a616633.png?_wi=2",              imageAlt: "AI automation illustration"
+              id: "capture",              title: "Instant Lead Capture",              description: "AI responds to missed calls and incoming leads with instant SMS. Customers confirm appointments via text without waiting for your team. No lead falls through the cracks.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-clean-modern-illustration-showing-an-a-1773800802173-4a616633.png",              imageAlt: "AI automation illustration"
             },
             {
-              id: "automate",              title: "24/7 Automated Follow-Up",              description: "Your system works while you sleep. Automatic appointment reminders, status updates, and follow-up sequences keep leads engaged and reduce no-shows by up to 40%.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-illustration-showing-a-24-1773800799769-04771ddb.png?_wi=2",              imageAlt: "24/7 service illustration"
+              id: "automate",              title: "24/7 Automated Follow-Up",              description: "Your system works while you sleep. Automatic appointment reminders, status updates, and follow-up sequences keep leads engaged and reduce no-shows by up to 40%.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-illustration-showing-a-24-1773800799769-04771ddb.png",              imageAlt: "24/7 service illustration"
             },
             {
-              id: "book",              title: "Instant Revenue Growth",              description: "Convert missed calls into confirmed bookings. No training required, no expensive new hires. Your existing team handles more jobs without overtime. See ROI in weeks, not months.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/an-upward-trending-chart-or-growth-arrow-1773800800390-61244f86.png?_wi=2",              imageAlt: "Revenue growth illustration"
+              id: "book",              title: "Instant Revenue Growth",              description: "Convert missed calls into confirmed bookings. No training required, no expensive new hires. Your existing team handles more jobs without overtime. See ROI in weeks, not months.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/an-upward-trending-chart-or-growth-arrow-1773800800390-61244f86.png",              imageAlt: "Revenue growth illustration"
             }
           ]}
           gridVariant="three-columns-all-equal-width"
@@ -215,7 +215,7 @@ export default function LandingPage() {
               id: "setup-time",              value: "48 hrs",              description: "Complete Setup"
             }
           ]}
-          gridVariant="four-items-2x2-equal-grid"
+          gridVariant="uniform-all-items-equal"
           animationType="slide-up"
           textboxLayout="default"
           useInvertedBackground={true}
