@@ -90,7 +90,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           features={[
             {
-              id: "capture",              title: "Instant Lead Capture",              description: "AI responds to missed calls and incoming leads with instant SMS. Customers confirm appointments via text without waiting for your team. No lead falls through the cracks.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-clean-modern-illustration-showing-an-a-1773800802173-4a616633.png?_wi=2",              imageAlt: "AI automation illustration"
+              id: "capture",              title: "Instant Lead Capture",              description: "AI responds to missed calls and incoming leads with instant SMS. Customers confirm appointments via text without waiting for your team. No lead falls through the cracks.",              imageSrc: "http://img.b2bpic.net/free-photo/two-financial-advisors-having-meeting-with-young-man-home-female-advisor-is-shaking-hands-with-client_637285-3890.jpg?id=25855699",              imageAlt: "AI automation illustration"
             },
             {
               id: "automate",              title: "24/7 Automated Follow-Up",              description: "Your system works while you sleep. Automatic appointment reminders, status updates, and follow-up sequences keep leads engaged and reduce no-shows by up to 40%.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/a-professional-illustration-showing-a-24-1773800799769-04771ddb.png?_wi=2",              imageAlt: "24/7 service illustration"
@@ -144,15 +144,15 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Mike Chen",              role: "Owner",              company: "Bay Area Roofing Solutions",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/professional-headshot-of-a-male-roofing--1773800800227-53883257.png",              imageAlt: "Mike Chen headshot"
+              imageSrc: "http://img.b2bpic.net/free-vector/blue-circle-with-white-user_78370-4707.jpg?id=145857007",              imageAlt: "Mike Chen headshot"
             },
             {
               id: "2",              name: "Sarah Martinez",              role: "Office Manager",              company: "Premier Home Services",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/professional-headshot-of-a-female-office-1773800799479-0b9871b3.png",              imageAlt: "Sarah Martinez headshot"
+              imageSrc: "http://img.b2bpic.net/free-vector/blue-circle-with-white-user_78370-4707.jpg?id=145857007",              imageAlt: "Sarah Martinez headshot"
             },
             {
               id: "3",              name: "James Wilson",              role: "Founder",              company: "Wilson & Co. Remodeling",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B6DeDzZR3Cjy6cmpPQOLvvWe4y/professional-headshot-of-a-male-hvac-or--1773800799921-09b25fab.png",              imageAlt: "James Wilson headshot"
+              imageSrc: "http://img.b2bpic.net/free-vector/blue-circle-with-white-user_78370-4707.jpg?id=145857007",              imageAlt: "James Wilson headshot"
             },
             {
               id: "4",              name: "David Kumar",              role: "Operations Manager",              company: "Bay Area HVAC Plus",              rating: 5,
